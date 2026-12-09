@@ -1,3 +1,12 @@
+## [v0.2.4] - 2026-12-09
+
+### Nouveautés
+- Ajout d'un indicateur sur le curseur
+- FIX: Gestion de la position du curseur
+- FIX: Meilleur gestion de l'inversion des lames
+
+---
+
 ## [v0.2.2] - 2026-12-09
 
 ### Nouveautés
