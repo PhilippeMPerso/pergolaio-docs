@@ -1,3 +1,11 @@
+## [v0.2.5] - 2026-12-13
+
+### Nouveautés
+- FIX: Restauration de la page de configuration de l'équipement qui ne fonctionnait plus
+- FIX: Amélioration de la gestion du curseur sur la version mobile
+
+---
+
 ## [v0.2.4] - 2026-12-09
 
 ### Nouveautés
