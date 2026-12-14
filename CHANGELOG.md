@@ -1,3 +1,10 @@
+## [v0.3.1] - 2026-12-14
+
+### Nouveautés
+- Masquage du message NODE_TLS_REJECT_UNAUTHORIZED (du à la box TaHoma)
+
+---
+
 ## [v0.3.0] - 2026-12-14
 
 ### Nouveautés
