@@ -1,3 +1,10 @@
+## [v0.3.0] - 2026-12-14
+
+### Nouveautés
+- FIX: Amélioration des logs et des évènements envoyés
+
+---
+
 ## [v0.2.5] - 2026-12-13
 
 ### Nouveautés
