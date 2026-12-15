@@ -1,3 +1,10 @@
+## [v0.4.0] - 2026-12-15
+
+### Nouveautés
+- Ajout des types génériques
+
+---
+
 ## [v0.3.1] - 2026-12-14
 
 ### Nouveautés
