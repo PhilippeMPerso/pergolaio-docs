@@ -1,3 +1,12 @@
+## [v0.5.0] - 2026-12-16
+
+### Nouveautés
+- FIX: Mémorise la taille de la tuile dans le Dashboard
+- Gestion du template en fonction de la présence des devices
+- Possibilité de supprimer un device dans l'équipement
+
+---
+
 ## [v0.4.0] - 2026-12-15
 
 ### Nouveautés
