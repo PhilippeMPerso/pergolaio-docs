@@ -1,3 +1,12 @@
+## [v0.5.1] - 2026-12-17
+
+### Nouveautés
+- Ajout dans le log la liste des devices de la TaHoma
+- Filtrage des devices par leur type
+- FIX: Meilleure gestion des évènements en cas d'interruption d'un ordre
+
+---
+
 ## [v0.5.0] - 2026-12-16
 
 ### Nouveautés
