@@ -1,3 +1,11 @@
+## [v0.6.0] - 2026-12-18
+
+### Nouveautés
+- Affichage de la valeur réelle du bouton My virtuel dans la configuration de l'équipement
+- Position max virtuelle des lames
+
+---
+
 ## [v0.5.1] - 2026-12-17
 
 ### Nouveautés
