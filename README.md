@@ -45,3 +45,6 @@ Il est aussi possible de changer virtuellement la position max des lames, si le 
 ## Compatibilité Google Home / Alexa
 
 Les commandes des équipements sont préconfigurées pour être associées à Google Home et Alexa. Il est possible de créer 2 équipements séparés, un avec les lames (à déclarer en type Volet dans les assistants), l'autre avec l'éclairage LED (à déclarer en type Lumière dans les assistants).
+
+<img width="900" alt="image" src="https://philippemperso.github.io/pergolaio-docs/images/Commandes_lames.png" />
+<img width="900" alt="image" src="https://philippemperso.github.io/pergolaio-docs/images/Commandes_led.png" />
